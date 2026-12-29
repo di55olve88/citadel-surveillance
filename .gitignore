@@ -1,0 +1,15 @@
+.venv/
+__pycache__/
+.pytest_cache/
+target/
+build/
+*.pem
+*.key
+*.crt
+secrets/
+recordings/
+*.mp4
+*.h264
+*.h265
+*.mkv
+.env
